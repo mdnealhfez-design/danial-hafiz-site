@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Danial Hafiz — Lindung Jiwa, Bina Legasi</title>
+  <meta name="description" content="Zurich Digital Takaful — Danial Hafiz membantu keluarga, usahawan dan masyarakat memahami perlindungan takaful dengan ilmu, keikhlasan dan sistem digital yang berkesan." />
+  <meta name="theme-color" content="#003A70" />
+  <link rel="canonical" href="http://danialhafiz.eu.org/" />
+  <link rel="alternate" href="https://sandbox-danialhafiz.netlify.app/" />
+
+  <!-- PWA manifest & icons -->
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Danial Hafiz">
+
+  <style>
+    :root{{--zurich-blue:#003A70;--brick-red:#8A2E2E;--aqua-teal:#00A5CF;--sand:#F8F9FA;--charcoal:#2E2E2E;}}
+    *{{box-sizing:border-box}}html,body{{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,var(--sand),#fff);color:var(--charcoal);}}
+    .shell{{min-height:100vh;display:flex;flex-direction:column;align-items:stretch;}}
+    /* Splash */
+    .splash{{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--zurich-blue),var(--brick-red));color:#fff;z-index:9999;transition:opacity .45s ease;backdrop-filter:blur(2px);}}
+    .splash.hidden{{opacity:0;pointer-events:none;visibility:hidden}}
+    .splash .logo{{width:110px;height:110px;border-radius:18px;display:grid;place-items:center;background:rgba(255,255,255,0.06);}}
+    .splash h1{{margin-top:12px;font-size:18px}}
+
+    header{{padding:28px 16px;text-align:center;background:linear-gradient(135deg,var(--zurich-blue),var(--brick-red));color:#fff}}
+    header h1{{margin:6px 0;font-size:28px}}
+    header p{{max-width:720px;margin:8px auto;opacity:0.95}}
+
+    main{{max-width:980px;margin:20px auto;padding:16px;flex:1}}
+    .hero{{background:linear-gradient(120deg,var(--zurich-blue),var(--brick-red));color:#fff;padding:24px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.08);display:flex;gap:16px;align-items:center;flex-wrap:wrap}}
+    .hero .left{{flex:1;min-width:240px;animation:fadeUp .6s ease both}}
+    .hero .right{{flex:0 0 200px;text-align:center;opacity:.98}}
+    .cta{{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:12px}}
+    .btn{{background:var(--aqua-teal);color:#003A70;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}}
+
+    section{{margin-top:26px}}
+    .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}}
+    .card{{background:#fff;padding:14px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,0.06)}}
+
+    /* testimonials */
+    .testimonials{{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}}
+    .testi{{padding:12px;border-radius:10px;background:#fff;box-shadow:0 8px 20px rgba(0,0,0,0.06)}}
+
+    /* floating whatsapp */
+    .wa-float{{position:fixed;right:16px;bottom:18px;background:var(--aqua-teal);color:#003A70;border-radius:999px;padding:12px 14px;box-shadow:0 12px 30px rgba(0,0,0,0.18);z-index:60;text-decoration:none;font-weight:700;display:flex;gap:8px;align-items:center}}
+
+    footer{{padding:18px;text-align:center;color:rgba(46,46,46,0.7);font-size:14px}}
+
+    @media (max-width:600px){{header h1{{font-size:22px}} .hero .right{{display:none}} .wa-float{{right:12px;bottom:12px;padding:10px 12px}}}}
+
+    @keyframes fadeUp{{from{{opacity:0;transform:translateY(12px)}}to{{opacity:1;transform:none}}}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div id="splash" class="splash" role="status" aria-hidden="false">
+      <div style="text-align:center">
+        <div class="logo"><svg width="68" height="68" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" rx="18" fill="url(#g)"/><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#003A70"/><stop offset="1" stop-color="#8A2E2E"/></linearGradient></defs><text x="50" y="60" text-anchor="middle" font-size="34" fill="#fff" font-family="Arial">DH</text></svg></div>
+        <h1>Danial Hafiz</h1>
+      </div>
+    </div>
+
+    <header>
+      <div style="max-width:980px;margin:auto">
+        <div style="font-size:13px;opacity:0.9">Zurich Digital Takaful</div>
+        <h1>Danial Hafiz</h1>
+        <div style="opacity:0.95">Lindung Jiwa, Bina Legasi. Saya membantu keluarga, usahawan dan masyarakat memahami perlindungan takaful dengan ilmu, keikhlasan dan sistem digital yang berkesan.</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="left">
+          <h2 id="hero-heading">Lindung Jiwa, Bina Legasi.</h2>
+          <p>Membantu individu & keluarga membuat keputusan perlindungan dengan tenang dan penuh makna.</p>
+          <div class="cta">
+            <a class="btn" href="https://wa.me/601160601296" target="_blank">💬 WhatsApp Saya</a>
+            <a class="btn" href="#takaful">📘 Fahami Takaful</a>
+          </div>
+        </div>
+        <div class="right" aria-hidden="true">
+          <div style="background:rgba(255,255,255,0.06);padding:12px;border-radius:10px;">Quick Info<br/><small style="opacity:.9">Protection · Legacy · Digital Growth</small></div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h3>Tentang Saya</h3>
+        <p>Saya percaya ketenangan tidak datang daripada angka, tapi daripada niat. Bila kita faham tujuan melindungi, setiap ringgit jadi ibadah, setiap keputusan jadi legasi.</p>
+      </section>
+
+      <section id="takaful">
+        <h3>Takaful — Fungsi & Nilai Sebenar</h3>
+        <div class="grid">
+          <div class="card"><h4>Kepentingan Takaful</h4><p>Takaful melindungi diri dan keluarga daripada risiko kewangan tidak dijangka.</p></div>
+          <div class="card"><h4>Kebaikan Takaful</h4><p>Takaful memupuk disiplin kewangan dan semangat saling membantu.</p></div>
+          <div class="card"><h4>Keperluan Takaful</h4><p>Takaful menjadi keperluan asas dalam perancangan kewangan seimbang.</p></div>
+          <div class="card"><h4>Takaful Berfungsi Sebagai</h4><p>Pelindung, penyelamat dan penyambung harapan.</p></div>
+          <div class="card"><h4>Kaitan Dengan Gaya Hidup Moden</h4><p>Takaful kini mudah diakses dan digital.</p></div>
+          <div class="card"><h4>Nilai Spiritual Dalam Takaful</h4><p>Takaful manifestasi kasih dan tanggungjawab demi keberkatan hidup.</p></div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <h3>Testimoni</h3>
+        <div class="testimonials">
+          <div class="testi">"Perkongsian Danial membuka mata saya — bukan sekadar pelan, tapi cara berfikir tentang masa depan."<br/><strong>— Puan Nadirah</strong></div>
+          <div class="testi">"Pendekatan Danial sangat mudah difahami dan jujur. Saya rasa lebih yakin buat keputusan."<br/><strong>— Encik Faris</strong></div>
+          <div class="testi">"Saya suka cara beliau terangkan konsep takaful tanpa tekanan."<br/><strong>— Cik Aina</strong></div>
+          <div class="testi">"Selepas sesi dengan Danial, saya mula nampak bagaimana takaful boleh jadi strategi bisnes."<br/><strong>— Tuan Hafiz</strong></div>
+          <div class="testi">"Beliau faham keperluan keluarga saya. Cara beliau memberi panduan sangat menyentuh hati."<br/><strong>— Puan Liyana</strong></div>
+          <div class="testi">"Danial bukan sekadar konsultan, tapi pemimpin yang bimbing dengan nilai."<br/><strong>— Encik Razlan</strong></div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Hubungi Saya</h3>
+        <p>Ingin berbincang atau semak pelan perlindungan yang sesuai? Hubungi saya di bawah.</p>
+        <p>💬 <a href="https://wa.me/601160601296" target="_blank">WhatsApp Saya</a></p>
+        <p>✉️ <a href="mailto:mdnealhfez@gmail.com">mdnealhfez@gmail.com</a></p>
+      </section>
+    </main>
+
+    <a class="wa-float" href="https://wa.me/601160601296" target="_blank">💬 WhatsApp</a>
+
+    <footer>
+      <strong>Danial Hafiz</strong><br/>Lindung Jiwa, Bina Legasi.<br/>© 2025 • All Rights Reserved
+    </footer>
+  </div>
+
+  <!-- Service worker registration -->
+  <script>
+    // Splash hide after load or 0.9s
+    window.addEventListener('load', function(){ setTimeout(()=>{document.getElementById('splash').classList.add('hidden');}, 900); });
+
+    if('serviceWorker' in navigator){ navigator.serviceWorker.register('/sw.js').catch(()=>{/*sw failed*/}); }
+
+    // Simple scroll reveal
+    const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.style.opacity=1; e.target.style.transform='none'; io.unobserve(e.target);} }); }, {threshold:0.12});
+    document.querySelectorAll('section').forEach(s=>{ s.style.opacity=0; s.style.transform='translateY(12px)'; io.observe(s); });
+  </script>
+</body>
+</html>
